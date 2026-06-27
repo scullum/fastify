@@ -421,3 +421,5 @@ dependencies:
 
 [hd-link]: https://www.herodevs.com/support/fastify-nes?utm_source=fastify&utm_medium=link&utm_campaign=github_readme
 [lts-link]: https://fastify.dev/docs/latest/Reference/LTS/
+
+<!-- Small test change for git workflow demonstration -->
